@@ -5,8 +5,8 @@
         <item>
             <title>1.0</title>
             <pubDate>Tue, 10 Feb 2026 21:21:48 +0100</pubDate>
-            <sparkle:version>1</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/marekadamczyk/code-inspector/releases/download/main/Code.Inspector.app.zip" length="8221978" type="application/octet-stream" sparkle:edSignature="QTZvI0F1NY7zM+qBhUZFppDCp2y91h2B/bResciMlhceZwwD9mufOWEBCVAgtNzRSBgkLEqVEPJSv5hq9CxuDA=="/>
         </item>
